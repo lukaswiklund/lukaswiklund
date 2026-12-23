@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Lukas 👋</h1>
 <p align="center">
-  Co-founder of <a href="https://forento.io">Forento</a> — an all-in-one platform for coaches, creators, and entrepreneurs to sell online courses, memberships, digital downloads, and coaching programs.
+  Founder of <a href="https://forento.io">Forento</a> — a platform for creators who want to sell online courses and digital content under their own brand.
 </p>
 
 <p align="center">
