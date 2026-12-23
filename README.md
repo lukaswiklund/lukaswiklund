@@ -13,13 +13,17 @@
 
 ### 🚀 Some of the things I'm building
 
-**[Forento](https://forento.io)** — an all-in-one platform for coaches, creators, and entrepreneurs to sell online courses, memberships, digital downloads, and coaching programs.
+**[Forento](https://forento.io)** — a platform for creators who want to sell online courses and digital content under their own brand.
 
-**[Nordic Nuclear Power](https://www.nordiskkarnkraft.se/en)** — a real-time monitoring dashboard for Nordic nuclear power plants.
+**[Inlake Interactive](https://www.inlakeinteractive.com/)** — the game studio behind High Voltage Republic, where you run a colony's power grid. It's in open beta right now.
 
-**[BRF Radar](https://brfradar.se/)** — a financial analysis tool for Swedish condominium associations to understand their financial health before buying a property.
+**[Nordic Nuclear Power](https://www.nordiskkarnkraft.se/en/se)** — live status of the nuclear reactors in Sweden and Finland.
 
-**[Sveriges Ekonomi](https://sverigesekonomi.se/)** — a comprehensive overview of local tax rates in different municipalities in Sweden.
+**[Sveriges Ekonomi](https://sverigesekonomi.se/)** — tools and data for exploring Sweden's public and private economy.
+
+**[BRF Radar](https://brfradar.se/)** — goes through a housing cooperative's finances and points out risks and likely fee increases before you buy an apartment.
+
+**[Superthread](https://superthread.lukaswiklund.se/)** — a free, open source mod for Cities: Skylines that speeds up big cities by using several CPU cores.
 
 ### 🛠️ Stack I work with
 
